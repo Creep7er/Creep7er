@@ -88,7 +88,7 @@ def main():
     user_details_lines = f"""
     \x1b[30;101mCreep7er@GitHub\x1b[0m
     --------------
-    \x1b[96mOS:     \x1b[93mFedora/Arch Linux, Android 11\x1b[0m
+    \x1b[96mOS:     \x1b[93mArch Linux, Android 14\x1b[0m
     \x1b[96mHost:   \x1b[93mUzbekistan  \x1b[94m\x1b[0m
     \x1b[96mKernel: \x1b[93mTG Bots & Software Development  \x1b[94m\x1b[0m
     \x1b[96mUptime: \x1b[93m{user_age.years} years, {user_age.months} months, {user_age.days} days\x1b[0m
